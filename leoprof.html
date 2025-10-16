@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Exemplo Elaborada</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #444;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #555;
+        }
+        section {
+            padding: 20px;
+        }
+        h2 {
+            color: #333;
+        }
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            flex: 1 1 200px;
+        }
+        .card img {
+            max-width: 100%;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 20px;
+        }
+        form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 400px;
+            margin: auto;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bem-vindo ao Meu Site Elaborado</h1>
+        <p>Exemplo de HTML mais completo com navegação, cards e formulário</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="home">
+        <h2>Home</h2>
+        <p>Esta é a seção inicial, onde você pode apresentar seu site e capturar a atenção dos visitantes.</p>
+    </section>
+
+    <section id="sobre">
+        <h2>Sobre Nós</h2>
+        <p>Informações sobre a empresa ou o propósito do site. Pode incluir história, missão e visão.</p>
+        <div class="cards">
+            <div class="card">
+                <img src="https://via.placeholder.com/200" alt="Imagem 1">
+                <h3>Card 1</h3>
+                <p>Descrição do card 1 com algum conteúdo informativo.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/200" alt="Imagem 2">
+                <h3>Card 2</h3>
+                <p>Descrição do card 2 com mais informações relevantes.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/200" alt="Imagem 3">
+                <h3>Card 3</h3>
+                <p>Descrição do card 3 que complementa os outros cards.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos">
+        <h2>Serviços</h2>
+        <p>Lista dos serviços ou produtos oferecidos:</p>
+        <ul>
+            <li>Serviço 1 - Descrição breve</li>
+            <li>Serviço 2 - Descrição breve</li>
+            <li>Serviço 3 - Descrição breve</li>
+        </ul>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Preencha o formulário abaixo para entrar em contato:</p>
+        <form>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome">
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Seu email">
+            
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Sua mensagem"></textarea>
+            
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Meu Site Elaborado. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
